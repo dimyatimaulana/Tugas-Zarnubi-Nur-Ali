@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sisfo Al Irsyad</title>
+<style>
+  html {
+    height: 100vh;
+  }
+  body {
+    top: 0;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #000;
+    align-content: middle;
+  }
+  .container {
+    width: 70%;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px 24px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+    position: relative;
+  }
+  @media only screen and (min-width: 560px) {
+    .container {
+      width: 400px;
+    }
+  }
+  .top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: #f8f8f8;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    font-size: 14px;
+    color: #555;
+  }
+  .top-bar .time {
+    flex: 1;
+  }
+  .top-bar .status-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .url-bar {
+    margin-top: 64px;
+    background: #ececec;
+    border-radius: 20px;
+    padding: 6px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #555;
+    font-size: 16px;
+  }
+  .url-bar .home-icon {
+    font-size: 22px;
+    cursor: pointer;
+  }
+  .url-bar input {
+    flex: 1;
+    background: none;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+  }
+  .url-bar .btn {
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .url-bar .menu-icon {
+    font-size: 22px;
+    cursor: pointer;
+  }
+  .close-icon {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  .logo-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .logo {
+    width: 80px;
+    height: auto;
+    margin: 0 auto 10px;
+    margin-start: auto;
+  }
+  h1 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 6px;
+  }
+  p.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 24px;
+  }
+  button.google-btn,
+  button.email-btn {
+    width: 100%;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    background-color: white;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 0;
+    margin-bottom: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+  }
+  button.google-btn:hover,
+  button.email-btn:hover {
+    background-color: #f0f0f0;
+  }
+  .google-icon {
+    width: 20px;
+    height: 20px;
+  }
+  .email-icon {
+    font-size: 18px;
+  }
+  .or-line {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin: 16px 0;
+    position: relative;
+  }
+  .or-line::before,
+  .or-line::after {
+    content: "";
+    height: 1px;
+    background: #d2d2d2;
+    position: absolute;
+    top: 50%;
+    width: 35%;
+  }
+  .or-line::before {
+    left: 0;
+  }
+  .or-line::after {
+    right: 0;
+  }
+  input[type="email"] {
+    width: 100%;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    outline: none;
+    color: #999;
+  }
+  input[type="email"]::placeholder {
+    color: #bbb;
+  }
+  button.continue-btn {
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    padding: 14px 0;
+    cursor: pointer;
+  }
+  .login-text {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #aaa;
+  }
+  .login-text a {
+    color: #777;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  /* Bottom navigation placeholders */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 56px;
+    background: #f8f8f8;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #999;
+  }
+</style>
+</head>
+  <body>
+    <div class="container">
+      <div class="close-icon">✕</div>
+      <div class="logo-wrapper">
+        <img class="logo" src="https://sma-alirsyadtegal.sch.id/wp-content/uploads/2024/10/logo-removebg-preview.png" alt="al-irsyad"/>
+      </div>
+      <h1>Buat Akun</h1>
+      <p class="subtitle">Sistem Informasi SMA AL IRSYAD</p>
+      
+      <button class="google-btn">
+        <img class="google-icon" src="https://www.citypng.com/public/uploads/preview/google-logo-icon-gsuite-hd-701751694791470gzbayltphh.png" alt="Google Logo" />
+        Lanjutkan dengan Google
+      </button>
+      
+      <button class="email-btn">
+        <span class="email-icon">✉️</span>
+        Email dan password
+      </button>
+      
+      <div class="or-line">Atau</div>
+      
+      <input type="email" placeholder="Alamat email" />
+      <button class="continue-btn">Continue</button>
+      <p class="login-text">Sudah punya akun ? <a href="#">Log in</a></p>
+    </div>
+  </body>
+</html>
